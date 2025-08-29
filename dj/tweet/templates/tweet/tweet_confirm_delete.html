@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+
+
+{% block title %}
+
+{% endblock %}
+
+{% block content %}
+<div class=container row gap-3>
+
+
+
+<h2 class="center"> are you really want to delete</h2>
+<form  method="post">
+{% csrf_token %}
+<button class="btn btn-danger">delete</button>
+<a class="btn btn-warning" href="{% url 'tweet_list' %}" >back</a>
+</form>
+
+</div>
+{% endblock %}
